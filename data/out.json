@@ -1,0 +1,478 @@
+{
+  "results": [
+    {
+      "text": "SHOCKING discovery: You won't BELIEVE what they just admitted!!!",
+      "labels": [
+        "clickbait",
+        "sensationalism"
+      ],
+      "evidence": {
+        "sensationalism": [
+          {
+            "match": "SHOCKING",
+            "span": [
+              0,
+              8
+            ]
+          },
+          {
+            "match": "You won't BELIEVE",
+            "span": [
+              20,
+              37
+            ]
+          }
+        ],
+        "clickbait": [
+          {
+            "match": "You won't BELIEVE",
+            "span": [
+              20,
+              37
+            ]
+          }
+        ]
+      },
+      "cues": {
+        "all_caps_words": 2,
+        "excess_exclamations": 1,
+        "ellipses": 0,
+        "numbers_anywhere": 0,
+        "rhetorical_qmarks": 0
+      },
+      "explanations": {
+        "clickbait": "Clickbait patterns designed to bait curiosity or exaggerate outcomes.",
+        "sensationalism": "Sensational or emotionally charged language intended to provoke excitement or outrage."
+      }
+    },
+    {
+      "text": "The deep state is planning a false flag to control you.",
+      "labels": [
+        "conspiracy"
+      ],
+      "evidence": {
+        "conspiracy": [
+          {
+            "match": "deep state",
+            "span": [
+              4,
+              14
+            ]
+          },
+          {
+            "match": "false flag",
+            "span": [
+              29,
+              39
+            ]
+          }
+        ]
+      },
+      "cues": {
+        "all_caps_words": 0,
+        "excess_exclamations": 0,
+        "ellipses": 0,
+        "numbers_anywhere": 0,
+        "rhetorical_qmarks": 0
+      },
+      "explanations": {
+        "conspiracy": "Conspiracy framing suggesting secret plots or powerful hidden groups."
+      }
+    },
+    {
+      "text": "Top 10 reasons you need this now?",
+      "labels": [
+        "clickbait"
+      ],
+      "evidence": {
+        "clickbait": [
+          {
+            "match": "Top 10",
+            "span": [
+              0,
+              6
+            ]
+          },
+          {
+            "match": "10 reasons",
+            "span": [
+              4,
+              14
+            ]
+          }
+        ]
+      },
+      "cues": {
+        "all_caps_words": 0,
+        "excess_exclamations": 0,
+        "ellipses": 0,
+        "numbers_anywhere": 1,
+        "rhetorical_qmarks": 1
+      },
+      "explanations": {
+        "clickbait": "Clickbait patterns designed to bait curiosity or exaggerate outcomes."
+      }
+    },
+    {
+      "text": "These CLOWNS in charge are clueless... case closed.",
+      "labels": [
+        "false_certainty"
+      ],
+      "evidence": {
+        "false_certainty": [
+          {
+            "match": "case closed",
+            "span": [
+              39,
+              50
+            ]
+          }
+        ]
+      },
+      "cues": {
+        "all_caps_words": 1,
+        "excess_exclamations": 0,
+        "ellipses": 1,
+        "numbers_anywhere": 0,
+        "rhetorical_qmarks": 0
+      },
+      "explanations": {
+        "false_certainty": "Expressions that overstate certainty or claim proof without nuance."
+      }
+    },
+    {
+      "text": "They are coming for your rights – real patriots must stand up.",
+      "labels": [
+        "us_vs_them"
+      ],
+      "evidence": {
+        "us_vs_them": [
+          {
+            "match": "They are coming for",
+            "span": [
+              0,
+              19
+            ]
+          },
+          {
+            "match": "real patriots",
+            "span": [
+              34,
+              47
+            ]
+          }
+        ]
+      },
+      "cues": {
+        "all_caps_words": 0,
+        "excess_exclamations": 0,
+        "ellipses": 0,
+        "numbers_anywhere": 0,
+        "rhetorical_qmarks": 0
+      },
+      "explanations": {
+        "us_vs_them": "Polarizing language framing issues as a conflict between in-groups and out-groups."
+      }
+    },
+    {
+      "text": "This simple trick doctors HATE (what happens next will amaze you).",
+      "labels": [
+        "clickbait"
+      ],
+      "evidence": {
+        "clickbait": [
+          {
+            "match": "what happens next",
+            "span": [
+              32,
+              49
+            ]
+          },
+          {
+            "match": "This simple trick",
+            "span": [
+              0,
+              17
+            ]
+          }
+        ]
+      },
+      "cues": {
+        "all_caps_words": 1,
+        "excess_exclamations": 0,
+        "ellipses": 0,
+        "numbers_anywhere": 0,
+        "rhetorical_qmarks": 0
+      },
+      "explanations": {
+        "clickbait": "Clickbait patterns designed to bait curiosity or exaggerate outcomes."
+      }
+    },
+    {
+      "text": "It's an undeniable fact: everyone knows the mainstream media is lying.",
+      "labels": [
+        "false_certainty",
+        "us_vs_them"
+      ],
+      "evidence": {
+        "false_certainty": [
+          {
+            "match": "undeniable fact",
+            "span": [
+              8,
+              23
+            ]
+          },
+          {
+            "match": "everyone knows",
+            "span": [
+              25,
+              39
+            ]
+          }
+        ],
+        "us_vs_them": [
+          {
+            "match": "mainstream media",
+            "span": [
+              44,
+              60
+            ]
+          }
+        ]
+      },
+      "cues": {
+        "all_caps_words": 0,
+        "excess_exclamations": 0,
+        "ellipses": 0,
+        "numbers_anywhere": 0,
+        "rhetorical_qmarks": 0
+      },
+      "explanations": {
+        "false_certainty": "Expressions that overstate certainty or claim proof without nuance.",
+        "us_vs_them": "Polarizing language framing issues as a conflict between in-groups and out-groups."
+      }
+    },
+    {
+      "text": "New World Order cover-up exposed — unbelievable!",
+      "labels": [
+        "conspiracy",
+        "sensationalism"
+      ],
+      "evidence": {
+        "sensationalism": [
+          {
+            "match": "exposed",
+            "span": [
+              25,
+              32
+            ]
+          },
+          {
+            "match": "unbelievable",
+            "span": [
+              35,
+              47
+            ]
+          }
+        ],
+        "conspiracy": [
+          {
+            "match": "New World Order",
+            "span": [
+              0,
+              15
+            ]
+          },
+          {
+            "match": "cover-up",
+            "span": [
+              16,
+              24
+            ]
+          }
+        ]
+      },
+      "cues": {
+        "all_caps_words": 0,
+        "excess_exclamations": 0,
+        "ellipses": 0,
+        "numbers_anywhere": 0,
+        "rhetorical_qmarks": 0
+      },
+      "explanations": {
+        "conspiracy": "Conspiracy framing suggesting secret plots or powerful hidden groups.",
+        "sensationalism": "Sensational or emotionally charged language intended to provoke excitement or outrage."
+      }
+    },
+    {
+      "text": "You won't believe this jaw-dropping breakthrough... 7 reasons why?",
+      "labels": [
+        "clickbait",
+        "sensationalism"
+      ],
+      "evidence": {
+        "sensationalism": [
+          {
+            "match": "jaw-dropping",
+            "span": [
+              23,
+              35
+            ]
+          },
+          {
+            "match": "breakthrough",
+            "span": [
+              36,
+              48
+            ]
+          },
+          {
+            "match": "You won't believe",
+            "span": [
+              0,
+              17
+            ]
+          }
+        ],
+        "clickbait": [
+          {
+            "match": "You won't believe",
+            "span": [
+              0,
+              17
+            ]
+          },
+          {
+            "match": "7 reasons",
+            "span": [
+              52,
+              61
+            ]
+          }
+        ]
+      },
+      "cues": {
+        "all_caps_words": 0,
+        "excess_exclamations": 0,
+        "ellipses": 1,
+        "numbers_anywhere": 1,
+        "rhetorical_qmarks": 1
+      },
+      "explanations": {
+        "clickbait": "Clickbait patterns designed to bait curiosity or exaggerate outcomes.",
+        "sensationalism": "Sensational or emotionally charged language intended to provoke excitement or outrage."
+      }
+    },
+    {
+      "text": "Only idiots fall for their psy-op, wake up sheeple!",
+      "labels": [
+        "ad_hominem",
+        "conspiracy"
+      ],
+      "evidence": {
+        "conspiracy": [
+          {
+            "match": "psy-op",
+            "span": [
+              27,
+              33
+            ]
+          }
+        ],
+        "ad_hominem": [
+          {
+            "match": "sheeple",
+            "span": [
+              43,
+              50
+            ]
+          }
+        ]
+      },
+      "cues": {
+        "all_caps_words": 0,
+        "excess_exclamations": 0,
+        "ellipses": 0,
+        "numbers_anywhere": 0,
+        "rhetorical_qmarks": 0
+      },
+      "explanations": {
+        "ad_hominem": "Personal attacks or insults directed at individuals or groups.",
+        "conspiracy": "Conspiracy framing suggesting secret plots or powerful hidden groups."
+      }
+    },
+    {
+      "text": "Take our country back from the elites.",
+      "labels": [
+        "us_vs_them"
+      ],
+      "evidence": {
+        "us_vs_them": [
+          {
+            "match": "the elites",
+            "span": [
+              27,
+              37
+            ]
+          },
+          {
+            "match": "Take our country back",
+            "span": [
+              0,
+              21
+            ]
+          }
+        ]
+      },
+      "cues": {
+        "all_caps_words": 0,
+        "excess_exclamations": 0,
+        "ellipses": 0,
+        "numbers_anywhere": 0,
+        "rhetorical_qmarks": 0
+      },
+      "explanations": {
+        "us_vs_them": "Polarizing language framing issues as a conflict between in-groups and out-groups."
+      }
+    },
+    {
+      "text": "Guaranteed results with one weird trick!",
+      "labels": [
+        "clickbait",
+        "false_certainty"
+      ],
+      "evidence": {
+        "false_certainty": [
+          {
+            "match": "Guaranteed",
+            "span": [
+              0,
+              10
+            ]
+          }
+        ],
+        "clickbait": [
+          {
+            "match": "one weird trick",
+            "span": [
+              24,
+              39
+            ]
+          }
+        ]
+      },
+      "cues": {
+        "all_caps_words": 0,
+        "excess_exclamations": 0,
+        "ellipses": 0,
+        "numbers_anywhere": 0,
+        "rhetorical_qmarks": 0
+      },
+      "explanations": {
+        "clickbait": "Clickbait patterns designed to bait curiosity or exaggerate outcomes.",
+        "false_certainty": "Expressions that overstate certainty or claim proof without nuance."
+      }
+    }
+  ]
+}
